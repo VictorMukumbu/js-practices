@@ -1,0 +1,30 @@
+{
+  "name": "John",
+  "age": 25,
+  "isStudent": false
+}
+Example A is valid because it is in double quote string format
+
+{
+  name: "John",
+  age: 25
+}
+example B is invalid because it uses plain text rather than string format
+
+{
+  "colors": ["red", "blue", "green"]
+}
+
+example C is valid because it uses string format
+
+{
+  "city": 'Nairobi'
+}
+
+example D is invalid because it uses single quote string rather than double quote string
+
+{
+  "id": 1,
+  "skills": ["HTML", "CSS", "JavaScript"],
+}
+example E is valid because it uses double quote string format
